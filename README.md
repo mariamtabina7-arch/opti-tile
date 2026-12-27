@@ -4,11 +4,12 @@ Automated ceramic tile surface defect inspection using **YOLOv8** (`edge-chippin
 
 ## Repository Files
 - `02_data.yaml`: Dataset paths and class order (`0: edge-chipping`, `1: hole`, `2: line`).
-- `03_train_and_eval.py`: YOLOv8 fine-tuning (`AdamW`) and validation metrics script.
 - `05_arduino_ir_buzzer.ino`: Arduino sketch for IR trigger detection and buzzer alert (`9600 baud`).
 - `08_run.py`: Main Raspberry Pi inspection cycle, power/energy calculation (`5.0 V`), CSV logging, and Supabase upload.
 - `09_manual_run.py`: Manual test script for local images or a single IP Webcam frame.
 - `best.pt`: Trained YOLOv8 model weights.
+- `colab_finetune_v3.py`: Colab YOLOv8 fine-tuning script (`epochs=100`, `imgsz=640`, `batch=16`, `patience=20`).
+- `dashboard/`: React + Vite real-time monitoring dashboard connected to Supabase.
 
 ## Environment Variables (for `08_run.py`)
 ```bash
@@ -18,4 +19,4 @@ python3 08_run.py
 ```
 
 ## Dataset, Training Runs & Results
-- Google Drive folder (`Ceramic_Final_Model_V2`, including `ceramic_combined_v2`, `ceramic_combined_v3`, `ceramic_model_v2`, `ceramic_model_v3_test`, and `V3_Test_Results`): https://drive.google.com/drive/folders/100UBlMAfRucNPncD7YvHEv9FYwvaFrEN
+- Google Drive folder (`Ceramic_Final_Model_V2`, including `ceramic_combined_v2`, `ceramic_combined_v3`, `ceramic_model_v2`, `ceramic_model_v3_test`, and `V3_Test_Results`): https://google.com
